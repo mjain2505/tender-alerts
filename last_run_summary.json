@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-11-28 19:33:52",
+  "checked_at_utc": "2026-11-29 01:53:56",
   "portals": [
     {
       "name": "CPPP - Central Government (all ministries)",
@@ -12,15 +12,31 @@
       "name": "Uttar Pradesh",
       "state": "Uttar Pradesh",
       "tenders_seen": 0,
-      "status": "HTTPSConnectionPool(host='etender.up.nic.in', port=443): Read timed out. (read timeout=25)",
-      "sample_titles": []
+      "status": "0 results (check URL / site structure)",
+      "sample_titles": [],
+      "diagnostic": {
+        "final_url": "https://etender.up.nic.in/Announcement.html",
+        "status_code": 200,
+        "html_length": 3199,
+        "page_title": "Portal Maintenance",
+        "total_links_on_page": 0,
+        "sample_links": []
+      }
     },
     {
       "name": "Maharashtra",
       "state": "Maharashtra",
       "tenders_seen": 0,
-      "status": "HTTPSConnectionPool(host='mahatenders.gov.in', port=443): Read timed out. (read timeout=25)",
-      "sample_titles": []
+      "status": "0 results (check URL / site structure)",
+      "sample_titles": [],
+      "diagnostic": {
+        "final_url": "https://mahatenders.gov.in/Announcement.html",
+        "status_code": 200,
+        "html_length": 3195,
+        "page_title": "Portal Maintenance",
+        "total_links_on_page": 0,
+        "sample_links": []
+      }
     },
     {
       "name": "Rajasthan",
@@ -70,7 +86,7 @@
       "name": "Punjab",
       "state": "Punjab",
       "tenders_seen": 0,
-      "status": "HTTPSConnectionPool(host='eproc.punjab.gov.in', port=443): Read timed out. (read timeout=25)",
+      "status": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
       "sample_titles": []
     },
     {
@@ -112,7 +128,7 @@
       "name": "Chhattisgarh",
       "state": "Chhattisgarh",
       "tenders_seen": 0,
-      "status": "HTTPSConnectionPool(host='eproc.cgstate.gov.in', port=443): Max retries exceeded with url: /nicgep/app (Caused by ConnectTimeoutError(<HTTPSConnection(host='eproc.cgstate.gov.in', port=443) at 0x7324b3f3f690>, 'Connection to eproc.cgstate.gov.in timed out. (connect timeout=25)'))",
+      "status": "HTTPSConnectionPool(host='eproc.cgstate.gov.in', port=443): Max retries exceeded with url: /nicgep/app (Caused by ConnectTimeoutError(<HTTPSConnection(host='eproc.cgstate.gov.in', port=443) at 0x790dc9b74590>, 'Connection to eproc.cgstate.gov.in timed out. (connect timeout=25)'))",
       "sample_titles": []
     },
     {
