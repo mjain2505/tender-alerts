@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-09 09:33:41",
+  "checked_at_utc": "2026-12-10 02:23:00",
   "portals": [
     {
       "name": "CPPP - Central Government (all ministries)",
@@ -12,21 +12,8 @@
       "name": "Uttar Pradesh",
       "state": "Uttar Pradesh",
       "tenders_seen": 0,
-      "status": "0 results (check URL / site structure)",
-      "sample_titles": [],
-      "diagnostic": {
-        "final_url": "https://etender.up.nic.in/nicgep/app",
-        "status_code": 200,
-        "html_length": 46181,
-        "page_title": "eProcurement System Government of Uttar Pradesh",
-        "total_links_on_page": 1,
-        "sample_links": [
-          {
-            "text": "Clear",
-            "href": "/nicgep/app?service=restart"
-          }
-        ]
-      }
+      "status": "404 Client Error: Not Found for url: https://etender.up.nic.in/Announcement.html",
+      "sample_titles": []
     },
     {
       "name": "Maharashtra",
@@ -37,7 +24,7 @@
       "diagnostic": {
         "final_url": "https://mahatenders.gov.in/nicgep/app",
         "status_code": 200,
-        "html_length": 46087,
+        "html_length": 46115,
         "page_title": "eProcurement System Government of Maharashtra",
         "total_links_on_page": 1,
         "sample_links": [
@@ -59,7 +46,7 @@
       "name": "Madhya Pradesh",
       "state": "Madhya Pradesh",
       "tenders_seen": 0,
-      "status": "HTTPSConnectionPool(host='mptenders.gov.in', port=443): Read timed out. (read timeout=25)",
+      "status": "403 Client Error: Forbidden for url: https://mptenders.gov.in/nicgep/app",
       "sample_titles": []
     },
     {
@@ -71,7 +58,7 @@
       "diagnostic": {
         "final_url": "https://wbtenders.gov.in/nicgep/app",
         "status_code": 200,
-        "html_length": 46122,
+        "html_length": 46102,
         "page_title": "eProcurement System of Government of West Bengal",
         "total_links_on_page": 1,
         "sample_links": [
@@ -135,7 +122,7 @@
       "name": "Chhattisgarh",
       "state": "Chhattisgarh",
       "tenders_seen": 0,
-      "status": "HTTPSConnectionPool(host='eproc.cgstate.gov.in', port=443): Max retries exceeded with url: /nicgep/app (Caused by ConnectTimeoutError(<HTTPSConnection(host='eproc.cgstate.gov.in', port=443) at 0x774ddd924450>, 'Connection to eproc.cgstate.gov.in timed out. (connect timeout=25)'))",
+      "status": "HTTPSConnectionPool(host='eproc.cgstate.gov.in', port=443): Max retries exceeded with url: /nicgep/app (Caused by ConnectTimeoutError(<HTTPSConnection(host='eproc.cgstate.gov.in', port=443) at 0x78da60274810>, 'Connection to eproc.cgstate.gov.in timed out. (connect timeout=25)'))",
       "sample_titles": []
     },
     {
