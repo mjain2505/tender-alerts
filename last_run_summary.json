@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-10 17:42:52",
+  "checked_at_utc": "2026-12-11 08:52:58",
   "portals": [
     {
       "name": "CPPP - Central Government (all ministries)",
@@ -17,7 +17,7 @@
       "diagnostic": {
         "final_url": "https://etender.up.nic.in/nicgep/app",
         "status_code": 200,
-        "html_length": 46069,
+        "html_length": 46087,
         "page_title": "eProcurement System Government of Uttar Pradesh",
         "total_links_on_page": 1,
         "sample_links": [
@@ -37,7 +37,7 @@
       "diagnostic": {
         "final_url": "https://mahatenders.gov.in/nicgep/app",
         "status_code": 200,
-        "html_length": 46103,
+        "html_length": 46111,
         "page_title": "eProcurement System Government of Maharashtra",
         "total_links_on_page": 1,
         "sample_links": [
@@ -64,7 +64,7 @@
       "diagnostic": {
         "final_url": "https://mptenders.gov.in/nicgep/app",
         "status_code": 200,
-        "html_length": 46080,
+        "html_length": 46056,
         "page_title": "eProcurement System Government of Madhya Pradesh",
         "total_links_on_page": 1,
         "sample_links": [
@@ -84,7 +84,7 @@
       "diagnostic": {
         "final_url": "https://wbtenders.gov.in/nicgep/app",
         "status_code": 200,
-        "html_length": 46086,
+        "html_length": 46114,
         "page_title": "eProcurement System of Government of West Bengal",
         "total_links_on_page": 1,
         "sample_links": [
@@ -148,7 +148,7 @@
       "name": "Chhattisgarh",
       "state": "Chhattisgarh",
       "tenders_seen": 0,
-      "status": "HTTPSConnectionPool(host='eproc.cgstate.gov.in', port=443): Max retries exceeded with url: /nicgep/app (Caused by ConnectTimeoutError(<HTTPSConnection(host='eproc.cgstate.gov.in', port=443) at 0x710735269310>, 'Connection to eproc.cgstate.gov.in timed out. (connect timeout=25)'))",
+      "status": "HTTPSConnectionPool(host='eproc.cgstate.gov.in', port=443): Max retries exceeded with url: /nicgep/app (Caused by ConnectTimeoutError(<HTTPSConnection(host='eproc.cgstate.gov.in', port=443) at 0x727f69372810>, 'Connection to eproc.cgstate.gov.in timed out. (connect timeout=25)'))",
       "sample_titles": []
     },
     {
