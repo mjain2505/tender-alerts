@@ -1,12 +1,25 @@
 {
-  "checked_at_utc": "2026-12-16 08:23:21",
+  "checked_at_utc": "2026-12-16 19:17:51",
   "portals": [
     {
       "name": "CPPP - Central Government (all ministries)",
       "state": "Central",
       "tenders_seen": 0,
-      "status": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-      "sample_titles": []
+      "status": "0 results (check URL / site structure)",
+      "sample_titles": [],
+      "diagnostic": {
+        "final_url": "https://eprocure.gov.in/eprocure/app",
+        "status_code": 200,
+        "html_length": 46179,
+        "page_title": "eProcurement System Government of India",
+        "total_links_on_page": 1,
+        "sample_links": [
+          {
+            "text": "Clear",
+            "href": "/eprocure/app?service=restart"
+          }
+        ]
+      }
     },
     {
       "name": "Uttar Pradesh",
@@ -17,7 +30,7 @@
       "diagnostic": {
         "final_url": "https://etender.up.nic.in/nicgep/app",
         "status_code": 200,
-        "html_length": 46077,
+        "html_length": 46123,
         "page_title": "eProcurement System Government of Uttar Pradesh",
         "total_links_on_page": 1,
         "sample_links": [
@@ -109,7 +122,7 @@
       "name": "Chhattisgarh",
       "state": "Chhattisgarh",
       "tenders_seen": 0,
-      "status": "HTTPSConnectionPool(host='eproc.cgstate.gov.in', port=443): Max retries exceeded with url: /nicgep/app (Caused by ConnectTimeoutError(<HTTPSConnection(host='eproc.cgstate.gov.in', port=443) at 0x7408a490dad0>, 'Connection to eproc.cgstate.gov.in timed out. (connect timeout=25)'))",
+      "status": "HTTPSConnectionPool(host='eproc.cgstate.gov.in', port=443): Max retries exceeded with url: /nicgep/app (Caused by ConnectTimeoutError(<HTTPSConnection(host='eproc.cgstate.gov.in', port=443) at 0x7a1434145490>, 'Connection to eproc.cgstate.gov.in timed out. (connect timeout=25)'))",
       "sample_titles": []
     },
     {
