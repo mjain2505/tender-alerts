@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-21 22:25:36",
+  "checked_at_utc": "2026-12-22 05:32:27",
   "portals": [
     {
       "name": "CPPP - Central Government (all ministries)",
@@ -10,7 +10,7 @@
       "diagnostic": {
         "final_url": "https://eprocure.gov.in/eprocure/app",
         "status_code": 200,
-        "html_length": 46199,
+        "html_length": 46219,
         "page_title": "eProcurement System Government of India",
         "total_links_on_page": 1,
         "sample_links": [
@@ -25,21 +25,8 @@
       "name": "Uttar Pradesh",
       "state": "Uttar Pradesh",
       "tenders_seen": 0,
-      "status": "0 results (check URL / site structure)",
-      "sample_titles": [],
-      "diagnostic": {
-        "final_url": "https://etender.up.nic.in/nicgep/app",
-        "status_code": 200,
-        "html_length": 46131,
-        "page_title": "eProcurement System Government of Uttar Pradesh",
-        "total_links_on_page": 1,
-        "sample_links": [
-          {
-            "text": "Clear",
-            "href": "/nicgep/app?service=restart"
-          }
-        ]
-      }
+      "status": "HTTPSConnectionPool(host='etender.up.nic.in', port=443): Read timed out. (read timeout=25)",
+      "sample_titles": []
     },
     {
       "name": "Maharashtra",
@@ -50,7 +37,7 @@
       "diagnostic": {
         "final_url": "https://mahatenders.gov.in/nicgep/app",
         "status_code": 200,
-        "html_length": 46017,
+        "html_length": 46069,
         "page_title": "eProcurement System Government of Maharashtra",
         "total_links_on_page": 1,
         "sample_links": [
@@ -70,7 +57,7 @@
       "diagnostic": {
         "final_url": "https://eproc.rajasthan.gov.in/nicgep/app",
         "status_code": 200,
-        "html_length": 46109,
+        "html_length": 46039,
         "page_title": "eProcurement System Government of Rajasthan",
         "total_links_on_page": 1,
         "sample_links": [
@@ -85,14 +72,14 @@
       "name": "Madhya Pradesh",
       "state": "Madhya Pradesh",
       "tenders_seen": 0,
-      "status": "HTTPSConnectionPool(host='mptenders.gov.in', port=443): Max retries exceeded with url: /nicgep/app (Caused by ConnectTimeoutError(<HTTPSConnection(host='mptenders.gov.in', port=443) at 0x7fafd0f3e010>, 'Connection to mptenders.gov.in timed out. (connect timeout=25)'))",
+      "status": "HTTPSConnectionPool(host='mptenders.gov.in', port=443): Max retries exceeded with url: /nicgep/app (Caused by ConnectTimeoutError(<HTTPSConnection(host='mptenders.gov.in', port=443) at 0x7f0f3c144b50>, 'Connection to mptenders.gov.in timed out. (connect timeout=25)'))",
       "sample_titles": []
     },
     {
       "name": "West Bengal",
       "state": "West Bengal",
       "tenders_seen": 0,
-      "status": "HTTPSConnectionPool(host='wbtenders.gov.in', port=443): Max retries exceeded with url: /nicgep/app (Caused by ConnectTimeoutError(<HTTPSConnection(host='wbtenders.gov.in', port=443) at 0x7fafd0e02e10>, 'Connection to wbtenders.gov.in timed out. (connect timeout=25)'))",
+      "status": "HTTPSConnectionPool(host='wbtenders.gov.in', port=443): Max retries exceeded with url: /nicgep/app (Caused by ConnectTimeoutError(<HTTPSConnection(host='wbtenders.gov.in', port=443) at 0x7f0f3bfffdd0>, 'Connection to wbtenders.gov.in timed out. (connect timeout=25)'))",
       "sample_titles": []
     },
     {
@@ -104,7 +91,7 @@
       "diagnostic": {
         "final_url": "https://tntenders.gov.in/nicgep/app",
         "status_code": 200,
-        "html_length": 46208,
+        "html_length": 46090,
         "page_title": "eProcurement System Government of Tamil Nadu",
         "total_links_on_page": 1,
         "sample_links": [
@@ -119,7 +106,7 @@
       "name": "Punjab",
       "state": "Punjab",
       "tenders_seen": 0,
-      "status": "HTTPSConnectionPool(host='eproc.punjab.gov.in', port=443): Max retries exceeded with url: /nicgep/app (Caused by ConnectTimeoutError(<HTTPSConnection(host='eproc.punjab.gov.in', port=443) at 0x7fafd0e67690>, 'Connection to eproc.punjab.gov.in timed out. (connect timeout=25)'))",
+      "status": "HTTPSConnectionPool(host='eproc.punjab.gov.in', port=443): Max retries exceeded with url: /nicgep/app (Caused by ConnectTimeoutError(<HTTPSConnection(host='eproc.punjab.gov.in', port=443) at 0x7f0f3bffff10>, 'Connection to eproc.punjab.gov.in timed out. (connect timeout=25)'))",
       "sample_titles": []
     },
     {
@@ -131,7 +118,7 @@
       "diagnostic": {
         "final_url": "https://etenders.hry.nic.in/nicgep/app",
         "status_code": 200,
-        "html_length": 46105,
+        "html_length": 46093,
         "page_title": "eProcurement System Government of Haryana",
         "total_links_on_page": 1,
         "sample_links": [
@@ -151,7 +138,7 @@
       "diagnostic": {
         "final_url": "https://tendersodisha.gov.in/nicgep/app",
         "status_code": 200,
-        "html_length": 45986,
+        "html_length": 46134,
         "page_title": "eProcurement System Government of Odisha",
         "total_links_on_page": 1,
         "sample_links": [
@@ -166,14 +153,14 @@
       "name": "Jharkhand",
       "state": "Jharkhand",
       "tenders_seen": 0,
-      "status": "HTTPSConnectionPool(host='jharkhandtenders.gov.in', port=443): Max retries exceeded with url: /nicgep/app (Caused by ConnectTimeoutError(<HTTPSConnection(host='jharkhandtenders.gov.in', port=443) at 0x7fafd0ecd510>, 'Connection to jharkhandtenders.gov.in timed out. (connect timeout=25)'))",
+      "status": "HTTPSConnectionPool(host='jharkhandtenders.gov.in', port=443): Max retries exceeded with url: /nicgep/app (Caused by ConnectTimeoutError(<HTTPSConnection(host='jharkhandtenders.gov.in', port=443) at 0x7f0f3c0b9750>, 'Connection to jharkhandtenders.gov.in timed out. (connect timeout=25)'))",
       "sample_titles": []
     },
     {
       "name": "Himachal Pradesh",
       "state": "Himachal Pradesh",
       "tenders_seen": 0,
-      "status": "HTTPSConnectionPool(host='hptenders.gov.in', port=443): Max retries exceeded with url: /nicgep/app (Caused by ConnectTimeoutError(<HTTPSConnection(host='hptenders.gov.in', port=443) at 0x7fafd0f52e50>, 'Connection to hptenders.gov.in timed out. (connect timeout=25)'))",
+      "status": "HTTPSConnectionPool(host='hptenders.gov.in', port=443): Max retries exceeded with url: /nicgep/app (Caused by ConnectTimeoutError(<HTTPSConnection(host='hptenders.gov.in', port=443) at 0x7f0f3c9afd90>, 'Connection to hptenders.gov.in timed out. (connect timeout=25)'))",
       "sample_titles": []
     },
     {
@@ -185,7 +172,7 @@
       "diagnostic": {
         "final_url": "https://uktenders.gov.in/nicgep/app",
         "status_code": 200,
-        "html_length": 46123,
+        "html_length": 46111,
         "page_title": "eProcurement System Government of Uttarakhand",
         "total_links_on_page": 1,
         "sample_links": [
@@ -200,14 +187,14 @@
       "name": "Chhattisgarh",
       "state": "Chhattisgarh",
       "tenders_seen": 0,
-      "status": "HTTPSConnectionPool(host='eproc.cgstate.gov.in', port=443): Max retries exceeded with url: /nicgep/app (Caused by ConnectTimeoutError(<HTTPSConnection(host='eproc.cgstate.gov.in', port=443) at 0x7fafd0f51b90>, 'Connection to eproc.cgstate.gov.in timed out. (connect timeout=25)'))",
+      "status": "HTTPSConnectionPool(host='eproc.cgstate.gov.in', port=443): Max retries exceeded with url: /nicgep/app (Caused by ConnectTimeoutError(<HTTPSConnection(host='eproc.cgstate.gov.in', port=443) at 0x7f0f3c068290>, 'Connection to eproc.cgstate.gov.in timed out. (connect timeout=25)'))",
       "sample_titles": []
     },
     {
       "name": "Assam",
       "state": "Assam",
       "tenders_seen": 0,
-      "status": "HTTPSConnectionPool(host='assamtenders.gov.in', port=443): Max retries exceeded with url: /nicgep/app (Caused by ConnectTimeoutError(<HTTPSConnection(host='assamtenders.gov.in', port=443) at 0x7fafd0e0e990>, 'Connection to assamtenders.gov.in timed out. (connect timeout=25)'))",
+      "status": "HTTPSConnectionPool(host='assamtenders.gov.in', port=443): Max retries exceeded with url: /nicgep/app (Caused by ConnectTimeoutError(<HTTPSConnection(host='assamtenders.gov.in', port=443) at 0x7f0f3c140650>, 'Connection to assamtenders.gov.in timed out. (connect timeout=25)'))",
       "sample_titles": []
     },
     {
@@ -219,7 +206,7 @@
       "diagnostic": {
         "final_url": "https://etenders.kerala.gov.in/nicgep/app",
         "status_code": 200,
-        "html_length": 46109,
+        "html_length": 46101,
         "page_title": "eTendering System Government of Keralam",
         "total_links_on_page": 1,
         "sample_links": [
@@ -234,7 +221,7 @@
       "name": "Jammu and Kashmir",
       "state": "Jammu and Kashmir",
       "tenders_seen": 0,
-      "status": "HTTPSConnectionPool(host='jktenders.gov.in', port=443): Max retries exceeded with url: /nicgep/app (Caused by ConnectTimeoutError(<HTTPSConnection(host='jktenders.gov.in', port=443) at 0x7fafd0e0ef90>, 'Connection to jktenders.gov.in timed out. (connect timeout=25)'))",
+      "status": "HTTPSConnectionPool(host='jktenders.gov.in', port=443): Max retries exceeded with url: /nicgep/app (Caused by ConnectTimeoutError(<HTTPSConnection(host='jktenders.gov.in', port=443) at 0x7f0f3c141f10>, 'Connection to jktenders.gov.in timed out. (connect timeout=25)'))",
       "sample_titles": []
     }
   ],
